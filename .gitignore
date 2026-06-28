@@ -1,0 +1,23 @@
+# CMake / Build
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Binários / objetos
+*.o
+*.obj
+*.exe
+*.out
+lumen_cpp
+
+# IDEs
+.idea/
+.vscode/
+
+# Sistema
+.DS_Store
+
+# Logs
+*.log
